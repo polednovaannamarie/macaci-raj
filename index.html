@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mačací raj - krmivo, maškrty a smart výbava pre mačky.">
+  <title>Mačací raj</title>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="icon" href="./assets/logo.png" type="image/png">
+</head>
+<body>
+  <a class="skip-link" href="#app">Preskočiť na obsah</a>
+
+  <header class="site-header">
+    <div class="shell header-main">
+      <a class="brand" href="#/" aria-label="Mačací raj - domov">
+        <img src="./assets/logo.png" alt="Mačací raj">
+        <span>Mačací raj</span>
+      </a>
+
+      <form class="search" id="search-form" role="search">
+        <span class="search__icon" aria-hidden="true">⌕</span>
+        <label class="sr-only" for="site-search">Hľadať produkty</label>
+        <input id="site-search" name="q" type="search" placeholder="Hľadať produkty">
+        <button type="submit" aria-label="Hľadať produkty">Hľadať</button>
+      </form>
+
+      <div class="header-actions">
+        <a class="cart-link" href="#/cart" aria-label="Prejsť do košíka">
+          <span class="cart-link__icon" aria-hidden="true">🛒</span>
+          <span class="cart-link__label">Košík</span>
+          <span class="cart-count" id="cart-count">0</span>
+        </a>
+      </div>
+    </div>
+
+    <nav class="shell main-nav" aria-label="Hlavná navigácia">
+      <div class="nav-group">
+        <a href="#/category/dry">Krmivo <span aria-hidden="true">⌄</span></a>
+        <div class="nav-menu">
+          <a href="#/category/dry">Suché krmivo</a>
+          <a href="#/category/wet">Mokré krmivo</a>
+        </div>
+      </div>
+      <a href="#/category/treats">Maškrty</a>
+      <a href="#/category/trial">Skúšobné balenia</a>
+      <div class="nav-group">
+        <a href="#/category/feeders">Smart zariadenia <span aria-hidden="true">⌄</span></a>
+        <div class="nav-menu">
+          <a href="#/category/feeders">Kŕmidlá</a>
+          <a href="#/category/toilets">Toalety</a>
+        </div>
+      </div>
+      <a href="#/contact">Kontakt</a>
+    </nav>
+  </header>
+
+  <main class="shell main-content" id="app" tabindex="-1"></main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-main">
+        <a class="footer-brand" href="#/">
+          <img src="./assets/logo.png" alt="">
+          <span>Mačací raj</span>
+        </a>
+        <nav class="footer-links" aria-label="Navigácia v pätičke">
+          <a href="#/info/about">O nás</a>
+          <a href="#/info/terms">Obchodné podmienky</a>
+          <a href="#/info/delivery">Doprava a platba</a>
+          <a href="#/info/complaints">Reklamácie</a>
+          <a href="#/info/privacy">Ochrana súkromia</a>
+          <a href="#/contact">Kontakt</a>
+        </nav>
+        <p class="footer-note">Katalóg krmiva, maškŕt a smart výbavy pre mačky.</p>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Anna-Marie Poledňová | Mačací raj</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./products.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
