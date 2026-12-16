@@ -232,9 +232,12 @@
 
   function productVisual(product, detail = false) {
     const status = productImageMarkup(product, detail);
+    const usesApricotPhoto = product?.id === 'P079'
+      || product?.id === 'SB219'
+      || product?.parentId === 'P079';
     return detail
-      ? `<div class="product-detail__visual">${status}</div>`
-      : `<div class="product-card__visual">${status}${product.photoStatus === 'verified' ? '<span class="photo-status">Ilustrácia</span>' : '<span class="photo-status">Ilustrácia nie je k dispozícii</span>'}</div>`;
+      ? `<div class="product-detail__visual${usesApricotPhoto ? ' product-detail__visual--apricot' : ''}">${status}</div>`
+      : `<div class="product-card__visual${usesApricotPhoto ? ' product-card__visual--apricot' : ''}">${status}${product.photoStatus === 'verified' ? '<span class="photo-status">Ilustrácia</span>' : '<span class="photo-status">Ilustrácia nie je k dispozícii</span>'}</div>`;
   }
 
   function formatPackage(product) {
