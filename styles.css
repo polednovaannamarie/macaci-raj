@@ -112,10 +112,6 @@ h1, h2, .category-tile h3, .brand span, .footer-brand span { -webkit-text-stroke
   transform:translateY(0) scale(.94);
   transform-origin:center;
 }
-.product-card__visual--apricot,
-.product-detail__visual--apricot {
-  background:#FCA165;
-}
 .product-detail__visual { border-radius:var(--radius); }
 .product-card__body { display:flex; min-height:190px; flex:1 1 auto; flex-direction:column; padding:13px 4px 5px; line-height:1.6; }
 .product-brand { margin:0 0 5px; color:var(--orange-hover); font-size:.68rem; font-weight:900; text-transform:uppercase; letter-spacing:.1em; }
