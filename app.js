@@ -14,7 +14,7 @@
     },
     wet: {
       title: 'Mokré krmivo',
-      description: 'Konzervy a kapsičky s prehľadom príchutí, hmotností a cien.',
+      description: 'Konzervy a kapsičky s prehľadom príchutí, hmotností a cien z produktového zošita.',
       icon: '◉',
     },
     treats: {
@@ -29,7 +29,7 @@
     },
     feeders: {
       title: 'Smart kŕmidlá',
-      description: 'Automatické kŕmidlá a praktické dávkovače pre každodenné kŕmenie.',
+      description: 'Automatické kŕmidlá a dávkovače z produktového katalógu.',
       icon: '⌁',
     },
     toilets: {
