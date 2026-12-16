@@ -109,7 +109,7 @@ h1, h2, .category-tile h3, .brand span, .footer-brand span { -webkit-text-stroke
   padding:0;
   object-fit:contain;
   object-position:center;
-  transform:translateY(-2%) scale(.88);
+  transform:translateY(0) scale(.94);
   transform-origin:center;
 }
 .product-card__visual--apricot,
