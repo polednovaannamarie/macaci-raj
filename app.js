@@ -610,16 +610,24 @@
   function contactPage() {
     app.innerHTML = `
       <div class="breadcrumbs"><a href="#/">Domov</a><span>/</span><span>Kontakt</span></div>
-      <header class="page-heading"><div><span class="eyebrow">RADI ŤA POČÚVAME</span><h1>Napíš nám</h1><p>Otázka k produktu alebo len mačací pozdrav? Zanechaj testovaciu správu.</p></div></header>
-      <div class="form-layout">
+      <header class="page-heading contact-heading"><div><span class="eyebrow">RADI VÁS POČÚVAME</span><h1>Napíšte nám</h1><p>Máte otázky k produktom alebo chcete poradiť? Radi Vám odpovieme.</p></div></header>
+      <div class="form-layout contact-layout">
         <form class="form-card" id="contact-form">
-          <div class="field"><label for="contact-name">Meno</label><input id="contact-name" name="name" autocomplete="name" required></div>
-          <div class="field"><label for="contact-email">E-mail</label><input id="contact-email" name="email" type="email" autocomplete="email" required></div>
-          <div class="field"><label for="contact-order">Číslo objednávky (nepovinné)</label><input id="contact-order" name="order"></div>
-          <div class="field"><label for="contact-message">Správa</label><textarea id="contact-message" name="message" required></textarea></div>
-          <button class="button" type="submit">Odoslať testovaciu správu</button>
+          <div class="contact-form__row">
+            <div class="field"><label for="contact-name">Meno a priezvisko</label><input id="contact-name" name="name" autocomplete="name" required></div>
+            <div class="field"><label for="contact-email">E-mail</label><input id="contact-email" name="email" type="email" autocomplete="email" required></div>
+          </div>
+          <div class="field"><label for="contact-order">Číslo objednávky <span class="field__optional">(nepovinné)</span></label><input id="contact-order" name="order"></div>
+          <div class="field"><label for="contact-message">Vaša správa</label><textarea id="contact-message" name="message" required></textarea></div>
+          <button class="button contact-form__button" type="submit">Odoslať správu</button>
         </form>
-        <aside class="contact-aside"><span class="contact-aside__mark" aria-hidden="true">✉</span><h2>Napíšte nám</h2><p>Napíšte nám a my vám s radosťou odpovieme na Vaše otázky. Ďakujeme za Vaše podnety!</p></aside>
+        <aside class="contact-aside">
+          <span class="contact-aside__mark" aria-hidden="true">✉</span>
+          <span class="eyebrow">KONTAKTUJTE NÁS</span>
+          <h2>Máte otázky?</h2>
+          <p>Radi Vám odpovieme na Vaše otázky a pomôžeme Vám vybrať vhodné produkty pre Vašu mačku.</p>
+          <p class="contact-aside__thanks">Ďakujeme za Vaše podnety!</p>
+        </aside>
       </div>`;
   }
 
