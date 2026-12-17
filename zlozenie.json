@@ -1,0 +1,1485 @@
+{
+  "S001": {
+    "mainIngredients": "Kurča (26 % čerstvé, 20 % dehydrované), hrach 25 %, jablká 8 %, tekvica 6 %, hydinový tuk 4 %, lososový olej 2 %, psyllium, kuracia pečeň, kvasnice, ľan, byliny, minerály a prebiotiká."
+  },
+  "SB001": {
+    "parentId": "S001"
+  },
+  "S002": {
+    "mainIngredients": "Kurča (26 % čerstvé, 20 % dehydrované), hrach 25 %, jablká 8 %, tekvica 6 %, hydinový tuk 4 %, lososový olej 2 %, psyllium, kuracia pečeň, kvasnice, ľan, byliny, minerály a prebiotiká."
+  },
+  "SB002": {
+    "parentId": "S002"
+  },
+  "S003": {
+    "mainIngredients": "Morčacie 26 %, sušený losos 26 %, hrach 16 %, cícer 11 % a hydinový tuk 8 %."
+  },
+  "SB003": {
+    "parentId": "S003"
+  },
+  "S004": {
+    "mainIngredients": "Morčacie 30 %, čerstvé kura 26 %, po 12 % hydinového tuku a hrachu, cícer 8 %, olej z lososa 3 %."
+  },
+  "SB004": {
+    "parentId": "S004"
+  },
+  "S005": {
+    "mainIngredients": "Čerstvá kačica a dehydrované morčacie po 26 %, hrach 16 % a cícer."
+  },
+  "SB005": {
+    "parentId": "S005"
+  },
+  "S006": {
+    "mainIngredients": "Čerstvý losos a sušené kurča po 26 %, hrach 14 %, cícer 8 %, tuk z hydiny 6 %."
+  },
+  "SB006": {
+    "parentId": "S006"
+  },
+  "S007": {
+    "mainIngredients": "Sušené kura 40 %, ryža, tuk z kurčaťa, hrach a jablčná dužina."
+  },
+  "SB007": {
+    "parentId": "S007"
+  },
+  "S008": {
+    "mainIngredients": "Jahňacie 26 %, morčacie 12 %, ryža, hrach a tuk z kurčaťa."
+  },
+  "SB008": {
+    "parentId": "S008"
+  },
+  "S009": {
+    "mainIngredients": "Losos a morčacie bielkoviny po 26 %, hovädzí tuk 12 %, hrach, hydrolyzovaný morčací proteín 11 % a pečeň."
+  },
+  "SB009": {
+    "parentId": "S009"
+  },
+  "S010": {
+    "mainIngredients": "Kačica 34 %, bažant 25 %, hrach 12 % a tuk z kurčaťa."
+  },
+  "SB010": {
+    "parentId": "S010"
+  },
+  "S011": {
+    "mainIngredients": "Múčka z diviaka 35 % a jahňacie mäso."
+  },
+  "SB011": {
+    "parentId": "S011"
+  },
+  "S012": {
+    "mainIngredients": "Sob a múčka z diviaka po 28 %, žltý hrach."
+  },
+  "SB012": {
+    "parentId": "S012"
+  },
+  "S013": {
+    "mainIngredients": "Sušený hydinový proteín, kukurica, lepok z pšenice a rastlinná vláknina."
+  },
+  "SB013": {
+    "parentId": "S013"
+  },
+  "S014": {
+    "mainIngredients": "Hydinové a bravčové bielkoviny, tuky živočíšneho pôvodu a ryža."
+  },
+  "SB014": {
+    "parentId": "S014"
+  },
+  "S015": {
+    "mainIngredients": "Hydinový proteín, ryža, pšenica vrátane lepku a kukurica."
+  },
+  "SB015": {
+    "parentId": "S015"
+  },
+  "S016": {
+    "mainIngredients": "Sušené bielkoviny z hydiny, ryža, pšeničný lepok a živočíšne tuky."
+  },
+  "SB016": {
+    "parentId": "S016"
+  },
+  "S017": {
+    "mainIngredients": "Hydinový proteín, lepok z pšenice a kukurica."
+  },
+  "SB017": {
+    "parentId": "S017"
+  },
+  "S018": {
+    "mainIngredients": "Morčacie 20 %, hydinový proteín, ryža, kukurica a kukuričná bielkovinová múčka."
+  },
+  "SB018": {
+    "parentId": "S018"
+  },
+  "S019": {
+    "mainIngredients": "Morčacie 18 % a múčka z kukuričných bielkovín."
+  },
+  "SB019": {
+    "parentId": "S019"
+  },
+  "S020": {
+    "mainIngredients": "Losos 15 %, pšenica 14 %, hydinový proteín, sójová múka a kukurica."
+  },
+  "SB020": {
+    "parentId": "S020"
+  },
+  "S021": {
+    "mainIngredients": "Sliepka 17 %, pšenica 14 %, sušené bielkoviny z hydiny, pšeničný lepok a živočíšny tuk."
+  },
+  "SB021": {
+    "parentId": "S021"
+  },
+  "S022": {
+    "mainIngredients": "Kuracie zložky 49,5 % (46 % múčka a 3,5 % čerstvé kura), zemiaky a tuk z hydiny."
+  },
+  "SB022": {
+    "parentId": "S022"
+  },
+  "S023": {
+    "mainIngredients": "Kuracie 40 %, losos 9,5 %, zemiaky a tuk z hydiny 8 %."
+  },
+  "SB023": {
+    "parentId": "S023"
+  },
+  "S024": {
+    "mainIngredients": "Kuracie zložky najmenej 32 %, kukurica, ryža a tuk z hydiny."
+  },
+  "SB024": {
+    "parentId": "S024"
+  },
+  "S025": {
+    "mainIngredients": "Jahňacie (čerstvé aj sušené po 15 %), sušené kurča 14 %, hnedá ryža 11 % a hrach 10 %."
+  },
+  "SB025": {
+    "parentId": "S025"
+  },
+  "S026": {
+    "mainIngredients": "Obilniny, mäso a vedľajšie živočíšne produkty. Hnedé kúsky obsahujú 4 % hovädzieho."
+  },
+  "SB026": {
+    "parentId": "S026"
+  },
+  "S027": {
+    "mainIngredients": "Obilniny, mäso, živočíšne produkty a rastlinné bielkoviny. Vybrané tvary granúl obsahujú po 2 % kuracieho a hovädzieho."
+  },
+  "SB027": {
+    "parentId": "S027"
+  },
+  "S028": {
+    "mainIngredients": "Sušené bielkoviny z hydiny 30 %, ryžová a kukuričná múka, kukurica, jačmeň, tuky a oleje."
+  },
+  "SB028": {
+    "parentId": "S028"
+  },
+  "S029": {
+    "mainIngredients": "Sušená hydina 35 % (kurča a moriak), čerstvé kurča 9 %, kukurica, jačmeň, proso a repná dužina."
+  },
+  "SB029": {
+    "parentId": "S029"
+  },
+  "S030": {
+    "mainIngredients": "Morčacie 18 %, ryža 15 % a sušené bielkoviny z morky."
+  },
+  "SB030": {
+    "parentId": "S030"
+  },
+  "S031": {
+    "mainIngredients": "Sušené bielkoviny z hydiny, ryža, pšeničný lepok a živočíšne tuky."
+  },
+  "SB031": {
+    "parentId": "S031"
+  },
+  "S032": {
+    "mainIngredients": "Sušené bielkoviny z hydiny, ryža, pšeničný lepok a živočíšne tuky."
+  },
+  "SB032": {
+    "parentId": "S032"
+  },
+  "S033": {
+    "mainIngredients": "Sušený hydinový proteín, kukurica, lepok z pšenice a rastlinná vláknina."
+  },
+  "SB033": {
+    "parentId": "S033"
+  },
+  "S034": {
+    "mainIngredients": "Hydinové a bravčové bielkoviny, tuky živočíšneho pôvodu a ryža."
+  },
+  "SB034": {
+    "parentId": "S034"
+  },
+  "S035": {
+    "mainIngredients": "Kukurica, pšenica a jej lepok, sušené bielkoviny z hydiny a živočíšne tuky."
+  },
+  "SB035": {
+    "parentId": "S035"
+  },
+  "S036": {
+    "mainIngredients": "Kuracie zložky 49,5 % (46 % múčka a 3,5 % čerstvé kura), zemiaky a tuk z hydiny."
+  },
+  "SB036": {
+    "parentId": "S036"
+  },
+  "S037": {
+    "mainIngredients": "Kuracie 44 %, zemiaky, tuk z hydiny 8 %, kačacia múčka 4 %, repné rezky a pivovarské kvasnice."
+  },
+  "SB037": {
+    "parentId": "S037"
+  },
+  "S038": {
+    "mainIngredients": "Kuracie 44 %, zemiaky, tuk z hydiny 8 %, kačacia múčka 4 %, repné rezky a pivovarské kvasnice."
+  },
+  "SB038": {
+    "parentId": "S038"
+  },
+  "S039": {
+    "mainIngredients": "Kuracie zložky 49 %, z toho 46 % sušeného a 3 % čerstvého kurčaťa."
+  },
+  "SB039": {
+    "parentId": "S039"
+  },
+  "S040": {
+    "mainIngredients": "Kuracie 40 %, losos 9,5 %, zemiaky a tuk z hydiny 8 %."
+  },
+  "SB040": {
+    "parentId": "S040"
+  },
+  "S041": {
+    "mainIngredients": "Morčacie 18 %, ryža 15 % a sušené bielkoviny z morky."
+  },
+  "SB041": {
+    "parentId": "S041"
+  },
+  "S042": {
+    "mainIngredients": "Morčacie 17 %, bielkoviny z hydiny, ryža, kukurica, pšeničný lepok, celulóza, bravčový tuk a minerály."
+  },
+  "SB042": {
+    "parentId": "S042"
+  },
+  "S043": {
+    "mainIngredients": "Losos 20 %, sušený hydinový proteín, ryža a múčka z kukuričného proteínu."
+  },
+  "SB043": {
+    "parentId": "S043"
+  },
+  "S044": {
+    "mainIngredients": "Losos 20 %, sušený hydinový proteín, ryža a múčka z kukuričného proteínu."
+  },
+  "SB044": {
+    "parentId": "S044"
+  },
+  "S045": {
+    "mainIngredients": "Hydinový proteín vrátane kačacieho, celozrnná kukurica, hydinový tuk, zemiaky, repná vláknina a oškvarky."
+  },
+  "SB045": {
+    "parentId": "S045"
+  },
+  "S046": {
+    "mainIngredients": "Hydinová múčka 20 %, oškvarky 15 % vrátane hovädzích, kukurica a múka z ryže a kukurice."
+  },
+  "SB046": {
+    "parentId": "S046"
+  },
+  "S047": {
+    "mainIngredients": "Sušená hydinová bielkovina 32 %, múka z kukurice, tuky a oleje."
+  },
+  "SB047": {
+    "parentId": "S047"
+  },
+  "S048": {
+    "mainIngredients": "Sušená hydina 38 % (kura a moriak), čerstvé kura 15 %, kukurica a bravčový tuk."
+  },
+  "SB048": {
+    "parentId": "S048"
+  },
+  "S049": {
+    "mainIngredients": "Sušené kuracie a morčacie spolu 40 %, jahňacie 4 %, kukurica, jačmeň, bravčový tuk a repné rezky."
+  },
+  "SB049": {
+    "parentId": "S049"
+  },
+  "S050": {
+    "mainIngredients": "Sušený kurací proteín 38 %, ryža 7 %, hydrolyzovaná pečeň z hydiny 3 %, kukurica, hydinový tuk, lignocelulóza a repné rezky."
+  },
+  "SB050": {
+    "parentId": "S050"
+  },
+  "S051": {
+    "mainIngredients": "Hydinové a bravčové bielkoviny, tuky živočíšneho pôvodu a ryža."
+  },
+  "SB051": {
+    "parentId": "S051"
+  },
+  "S052": {
+    "mainIngredients": "Hydinové a bravčové bielkoviny, tuky živočíšneho pôvodu a ryža."
+  },
+  "SB052": {
+    "parentId": "S052"
+  },
+  "S053": {
+    "mainIngredients": "Sušené bielkoviny z hydiny, ryža, pšeničný lepok, živočíšny tuk, kukurica a hydrolyzované bielkoviny."
+  },
+  "SB053": {
+    "parentId": "S053"
+  },
+  "S054": {
+    "mainIngredients": "Sušený hydinový proteín, kukurica, lepok z pšenice a rastlinná vláknina."
+  },
+  "SB054": {
+    "parentId": "S054"
+  },
+  "S055": {
+    "mainIngredients": "Sušený hydinový proteín, kukuričná aj pšeničná múka, živočíšny tuk, pšeničný lepok a ryža."
+  },
+  "SB055": {
+    "parentId": "S055"
+  },
+  "S056": {
+    "mainIngredients": "Sušený hydinový proteín, kukuričná aj pšeničná múka, živočíšny tuk, pšeničný lepok a ryža."
+  },
+  "SB056": {
+    "parentId": "S056"
+  },
+  "S057": {
+    "mainIngredients": "Sušené bielkoviny z hydiny a bravčového mäsa, ryža."
+  },
+  "SB057": {
+    "parentId": "S057"
+  },
+  "S058": {
+    "mainIngredients": "Sušené bielkoviny z hydiny a bravčového mäsa, ryža."
+  },
+  "SB058": {
+    "parentId": "S058"
+  },
+  "S059": {
+    "mainIngredients": "Sušené bielkoviny z hydiny a bravčového mäsa, ryža."
+  },
+  "SB059": {
+    "parentId": "S059"
+  },
+  "S060": {
+    "mainIngredients": "Sušené bielkoviny z hydiny a bravčového mäsa, ryža."
+  },
+  "SB060": {
+    "parentId": "S060"
+  },
+  "S061": {
+    "mainIngredients": "Pšenica a jej lepok, sušený hydinový proteín, kukurica, živočíšny tuk, minerály a repné rezky."
+  },
+  "SB061": {
+    "parentId": "S061"
+  },
+  "S062": {
+    "mainIngredients": "Hydinový proteín, ryža, pšenica vrátane lepku a kukurica."
+  },
+  "SB062": {
+    "parentId": "S062"
+  },
+  "S063": {
+    "mainIngredients": "Morčacie 17 %, pšenica 16 % a sušený hydinový proteín."
+  },
+  "SB063": {
+    "parentId": "S063"
+  },
+  "S064": {
+    "mainIngredients": "Hovädzie pľúca 16 %, pšenica 14 %, sušené hydinové bielkoviny a múka zo sóje."
+  },
+  "SB064": {
+    "parentId": "S064"
+  },
+  "S065": {
+    "mainIngredients": "Hydinový proteín a tuk, celozrnná kukurica, ryža a sušené oškvarky."
+  },
+  "SB065": {
+    "parentId": "S065"
+  },
+  "S066": {
+    "mainIngredients": "Ryža, múčka z hydiny, kukurica, oškvarky, celulóza, repná vláknina a hydinový tuk."
+  },
+  "SB066": {
+    "parentId": "S066"
+  },
+  "S067": {
+    "mainIngredients": "Múčka z lososa 30 %, losos 16 %, hrach 17 %, múčka zo sleďa 14 % a tuk z kurčaťa 9 %."
+  },
+  "SB067": {
+    "parentId": "S067"
+  },
+  "S068": {
+    "mainIngredients": "Sušené bielkoviny z hydiny 30 % a z lososa 10 %, hydinový tuk, zemiaky, bataty, hrachová múka a vláknina z repy."
+  },
+  "SB068": {
+    "parentId": "S068"
+  },
+  "S069": {
+    "mainIngredients": "Čerstvé aj sušené kurča po 26 %, hrach 18 %, cícer 8 %, jablká 7 %, hydinový tuk 5 % a lososový olej."
+  },
+  "SB069": {
+    "parentId": "S069"
+  },
+  "S070": {
+    "mainIngredients": "Kuracie zložky 49,5 % (46 % múčka a 3,5 % čerstvé kura), zemiaky a tuk z hydiny."
+  },
+  "SB070": {
+    "parentId": "S070"
+  },
+  "M001": {
+    "mainIngredients": "Hovädzie zložky 65 % vrátane pľúc, srdca, mäsa a obličiek, uhličitan vápenatý."
+  },
+  "SB071": {
+    "parentId": "M001"
+  },
+  "M002": {
+    "mainIngredients": "Tuniak 55 %, ryža 1,5 %, rafinovaný slnečnicový olej 2 % a minerály."
+  },
+  "SB072": {
+    "parentId": "M002"
+  },
+  "M003": {
+    "mainIngredients": "Hovädzie zložky 30 %, kuracie 29 %, zverina 6 %, uhličitan vápenatý a soľ."
+  },
+  "SB073": {
+    "parentId": "M003"
+  },
+  "M004": {
+    "mainIngredients": "Hovädzie zložky 37 %, pečeň z kuraťa 20 %, srdcia z kačice 8 %, vývar a minerály."
+  },
+  "SB074": {
+    "parentId": "M004"
+  },
+  "M005": {
+    "mainIngredients": "Kura vrátane vnútorností a tuku 60 %, losos 10 %, uhličitan vápenatý a soľ."
+  },
+  "SB075": {
+    "parentId": "M005"
+  },
+  "M006": {
+    "mainIngredients": "Hovädzie mäso a vnútornosti 35 %, kuracie zložky vrátane pečene a krkov 30 %, uhličitan vápenatý."
+  },
+  "SB076": {
+    "parentId": "M006"
+  },
+  "M007": {
+    "mainIngredients": "Kuracie 44 %, srdcia z morky 16 %, králičie mäso 10 %, uhličitan vápenatý a soľ."
+  },
+  "SB077": {
+    "parentId": "M007"
+  },
+  "M008": {
+    "mainIngredients": "Morčacie zložky 40 %, kuracie 24 %, krevety 6 % a minerály."
+  },
+  "SB078": {
+    "parentId": "M008"
+  },
+  "M009": {
+    "mainIngredients": "Hovädzie zložky 65 % vrátane pľúc, srdca, mäsa a obličiek, uhličitan vápenatý."
+  },
+  "SB079": {
+    "parentId": "M009"
+  },
+  "M010": {
+    "mainIngredients": "Morčacie zložky 55 %, kuracia pečeň a tuk spolu 15 %, vývar a minerály."
+  },
+  "SB080": {
+    "parentId": "M010"
+  },
+  "M011": {
+    "mainIngredients": "Morčacie 57 %, jahňacie pľúca 10 %, tuk z kurčaťa, soľ a uhličitan vápenatý."
+  },
+  "SB081": {
+    "parentId": "M011"
+  },
+  "M012": {
+    "mainIngredients": "Hovädzie zložky 39 %, jahňacia pečeň a pľúca 26 %, vývar 31 %, soľ a uhličitan vápenatý."
+  },
+  "SB082": {
+    "parentId": "M012"
+  },
+  "M013": {
+    "mainIngredients": "Hovädzie zložky 30 %, kuracie 29 %, zverina 6 %, uhličitan vápenatý a soľ."
+  },
+  "SB083": {
+    "parentId": "M013"
+  },
+  "M014": {
+    "mainIngredients": "Kuracie zložky 37 %, morčacie srdcia 20 %, kačacie srdcia 6 %, minerály a vývar."
+  },
+  "SB084": {
+    "parentId": "M014"
+  },
+  "M015": {
+    "mainIngredients": "Kuracie mäso, vnútornosti a tuk spolu 60 %, losos 10 %, soľ a uhličitan vápenatý."
+  },
+  "SB085": {
+    "parentId": "M015"
+  },
+  "M016": {
+    "mainIngredients": "Kuracie 44 %, srdcia z morky 16 %, králičie mäso 10 %, uhličitan vápenatý a soľ."
+  },
+  "SB086": {
+    "parentId": "M016"
+  },
+  "M017": {
+    "mainIngredients": "Hovädzie zložky 30 %, kuracie 29 %, zverina 6 %, uhličitan vápenatý a soľ."
+  },
+  "SB087": {
+    "parentId": "M017"
+  },
+  "M018": {
+    "mainIngredients": "Hovädzie zložky 27 %, kuracie 24 %, králičie vnútornosti 12 %, minerály, repkový a rybí olej."
+  },
+  "SB088": {
+    "parentId": "M018"
+  },
+  "M019": {
+    "mainIngredients": "Hovädzie zložky 32 %, teľacia pečeň a pľúca 17 %, kuracie vnútornosti 16 %, uhličitan vápenatý a soľ."
+  },
+  "SB089": {
+    "parentId": "M019"
+  },
+  "M020": {
+    "mainIngredients": "Štyri varianty s hovädzím základom. Podľa kapsičky doplnené o kurča, morku s krevetami, pštrosa alebo perličku. Obsahujú minerály."
+  },
+  "SB090": {
+    "parentId": "M020"
+  },
+  "M021": {
+    "mainIngredients": "V každej príchuti je 55 % kuracích zložiek a minerály. Ďalšiu zložku tvorí králik 10 %, tuniak 10 % alebo kačacie žalúdky a husacie srdce po 5 %."
+  },
+  "SB091": {
+    "parentId": "M021"
+  },
+  "M022": {
+    "mainIngredients": "Štyri varianty s hovädzím základom. Podľa kapsičky doplnené o kurča, morku s krevetami, pštrosa alebo perličku. Obsahujú minerály."
+  },
+  "SB092": {
+    "parentId": "M022"
+  },
+  "M023": {
+    "mainIngredients": "Biely tuniak v štyroch variantoch s kačicou, ananásom, tekvicou alebo krevetami."
+  },
+  "SB093": {
+    "parentId": "M023"
+  },
+  "M024": {
+    "mainIngredients": "Kurací základ, vývar a minerály. Šesť verzií obsahuje samotné kura alebo kombináciu s lososom, jahňacinou, králikom, zverinou či hovädzím."
+  },
+  "SB094": {
+    "parentId": "M024"
+  },
+  "M025": {
+    "mainIngredients": "Mäso a živočíšne produkty, obilniny. Vo variante s hovädzím tvoria hovädzie zložky 4 % kúskov."
+  },
+  "SB095": {
+    "parentId": "M025"
+  },
+  "M026": {
+    "mainIngredients": "Mäso a živočíšne produkty, obilniny a minerály. V kuracom variante je v kúskoch 4 % kuracieho."
+  },
+  "SB096": {
+    "parentId": "M026"
+  },
+  "M027": {
+    "mainIngredients": "Mäso, ryby a produkty z nich, obilniny, rastlinné proteíny a minerály. Zastúpenie zložiek sa líši podľa kapsičky Smell, Taste alebo Feel."
+  },
+  "SB097": {
+    "parentId": "M027"
+  },
+  "M028": {
+    "mainIngredients": "Hovädzie zložky 30 %, kuracie 29 %, zverina 6 %, uhličitan vápenatý a soľ."
+  },
+  "SB098": {
+    "parentId": "M028"
+  },
+  "M029": {
+    "mainIngredients": "Kuracie zložky 37 %, morčacie srdcia 20 %, kačacie srdcia 6 %, minerály a vývar."
+  },
+  "SB099": {
+    "parentId": "M029"
+  },
+  "M030": {
+    "mainIngredients": "Kuracie mäso 61 %, syr 4 %, minerály a olej z repky."
+  },
+  "SB100": {
+    "parentId": "M030"
+  },
+  "M031": {
+    "mainIngredients": "Kura 65 %, kocúrnik 0,1 %, minerály a olej z repky."
+  },
+  "SB101": {
+    "parentId": "M031"
+  },
+  "M032": {
+    "mainIngredients": "Kura 60 %, treska 5 %, minerály a olej z repky."
+  },
+  "SB102": {
+    "parentId": "M032"
+  },
+  "M033": {
+    "mainIngredients": "Hydina vrátane vnútorností 40 %, hovädzie zložky 23 %, minerály, olej z repky a slnečnice, rybí tuk."
+  },
+  "SB103": {
+    "parentId": "M033"
+  },
+  "M034": {
+    "mainIngredients": "Tri hovädzie receptúry. Prvá obsahuje aj kuraciu pečeň a kačacie srdcia, druhá morčacie zložky a krevety, tretia morčacie a králičie."
+  },
+  "SB104": {
+    "parentId": "M034"
+  },
+  "M035": {
+    "mainIngredients": "Tri hovädzie receptúry. Prvá obsahuje aj kuraciu pečeň a kačacie srdcia, druhá morčacie zložky a krevety, tretia morčacie a králičie."
+  },
+  "SB105": {
+    "parentId": "M035"
+  },
+  "M036": {
+    "mainIngredients": "Mäso a živočíšne produkty 14 % vrátane hovädzieho 4 %, rastlinné bielkoviny, ryby a produkty z nich, minerály a cukry."
+  },
+  "SB106": {
+    "parentId": "M036"
+  },
+  "M037": {
+    "mainIngredients": "Živočíšne produkty vrátane mäsa a rýb, losos 4 %, rastlinný proteín, minerály a cukry."
+  },
+  "SB107": {
+    "parentId": "M037"
+  },
+  "M038": {
+    "mainIngredients": "Mäso a ďalšie živočíšne zložky 14 % vrátane kuraťa, bielkoviny rastlinného pôvodu, rybie produkty, minerály a cukry."
+  },
+  "SB108": {
+    "parentId": "M038"
+  },
+  "M039": {
+    "mainIngredients": "Mäso a živočíšne zložky, rybie produkty vrátane lososa 4 %, obilniny a minerály."
+  },
+  "SB109": {
+    "parentId": "M039"
+  },
+  "M040": {
+    "mainIngredients": "Mäso a živočíšne produkty vrátane 4 % kuracieho v kúskoch, rastlinné produkty, obilniny, minerály a cukry."
+  },
+  "SB110": {
+    "parentId": "M040"
+  },
+  "M041": {
+    "mainIngredients": "Mäso a živočíšne produkty 57 % vrátane hovädzieho 4 %, minerály a rastlinné produkty."
+  },
+  "SB111": {
+    "parentId": "M041"
+  },
+  "M042": {
+    "mainIngredients": "Mäso a živočíšne produkty 58 % vrátane kuracích zložiek 12 %, minerály, rastlinné produkty a cukor."
+  },
+  "SB112": {
+    "parentId": "M042"
+  },
+  "M043": {
+    "mainIngredients": "Kura 66 % vrátane žalúdkov, pečene a sŕdc, kurací vývar 29 % a slnečnicový olej."
+  },
+  "SB113": {
+    "parentId": "M043"
+  },
+  "M044": {
+    "mainIngredients": null
+  },
+  "SB114": {
+    "parentId": "M044"
+  },
+  "M045": {
+    "mainIngredients": "Filety z tuniaka 75 %, vývar z rýb a ryža."
+  },
+  "SB115": {
+    "parentId": "M045"
+  },
+  "M046": {
+    "mainIngredients": "Kuracie prsia 75 %, vývar z kuraťa a ryža."
+  },
+  "SB116": {
+    "parentId": "M046"
+  },
+  "M047": {
+    "mainIngredients": "Tuniak pruhovaný 55 % vo variante bez ďalšej príchute."
+  },
+  "SB117": {
+    "parentId": "M047"
+  },
+  "M048": {
+    "mainIngredients": "Kuracie mäso 52 % vo variante bez ďalšej príchute."
+  },
+  "SB118": {
+    "parentId": "M048"
+  },
+  "M049": {
+    "mainIngredients": "Tuniak pruhovaný 75 %, vývar z rýb 24 % a ryža 1 %."
+  },
+  "SB119": {
+    "parentId": "M049"
+  },
+  "M050": {
+    "mainIngredients": "Filety z kurčaťa 75 %, vývar z kurčaťa 24 % a ryža 1 %."
+  },
+  "SB120": {
+    "parentId": "M050"
+  },
+  "M051": {
+    "mainIngredients": "Kuracie prsia 44 %, tuniak 27 %, syr 4 %, ryža 1 % a rybí vývar 24 %."
+  },
+  "SB121": {
+    "parentId": "M051"
+  },
+  "M052": {
+    "mainIngredients": "Tuniak pruhovaný 75 %, vývar z rýb 24 % a ryža 1 %."
+  },
+  "SB122": {
+    "parentId": "M052"
+  },
+  "M053": {
+    "mainIngredients": "Podľa príchute kuracie mäso samostatne alebo s tuniakom, ryža, syr, slnečnicový olej a vývar."
+  },
+  "SB123": {
+    "parentId": "M053"
+  },
+  "M054": {
+    "mainIngredients": "Tuniak 46,9 %, ryža 6 %, syr 5 %, aloe vera 4 %, slnečnicový olej 3 %, rybí vývar 2,7 %, vajce 0,3 % a voda."
+  },
+  "SB124": {
+    "parentId": "M054"
+  },
+  "M055": {
+    "mainIngredients": "Štyri polievky. Kura a losos s cuketou a mrkvou, tuniak s hráškom, kuracie filety s pečeňou a brokolicou, kuracie prsia so špargľou."
+  },
+  "SB125": {
+    "parentId": "M055"
+  },
+  "M056": {
+    "mainIngredients": "Podľa variantu kura 50 %, tuniak 46 % alebo sardinky 58 %. Dopĺňa ich ryža alebo ryžová múka a rastlinné želírujúce látky."
+  },
+  "SB126": {
+    "parentId": "M056"
+  },
+  "M057": {
+    "mainIngredients": "Mäso a živočíšne zložky, rastlinný proteín, ryby vrátane lososa 4 %, inulín, mrkva, oleje a minerály."
+  },
+  "SB127": {
+    "parentId": "M057"
+  },
+  "M058": {
+    "mainIngredients": "Hydinové zložky 65 %, vývar z hydiny 34 %, minerály a sušené škrupiny vajec po 0,5 %."
+  },
+  "SB128": {
+    "parentId": "M058"
+  },
+  "M059": {
+    "mainIngredients": "V rybích variantoch tuniak 43 %, syr 5,1 %, krab alebo losos 4 %, rybí vývar, ryža, slnečnicový olej, chlorid draselný a sušené vajce."
+  },
+  "SB129": {
+    "parentId": "M059"
+  },
+  "M060": {
+    "mainIngredients": "Živočíšne zložky z mäsa a rýb, obilniny, rastlinné bielkoviny, minerály a rastlinné produkty."
+  },
+  "SB130": {
+    "parentId": "M060"
+  },
+  "M061": {
+    "mainIngredients": "Mäso a živočíšne produkty, obilniny, rastlinné zložky a bielkovinové extrakty, minerály a kvasnice."
+  },
+  "SB131": {
+    "parentId": "M061"
+  },
+  "M062": {
+    "mainIngredients": "Hovädzie zložky 65 % vrátane pľúc, srdca, mäsa a obličiek, uhličitan vápenatý."
+  },
+  "SB132": {
+    "parentId": "M062"
+  },
+  "M063": {
+    "mainIngredients": "Hovädzie mäso a vnútornosti 50 %, srdcia z morky 15 %, soľ a uhličitan vápenatý."
+  },
+  "SB133": {
+    "parentId": "M063"
+  },
+  "M064": {
+    "mainIngredients": "Hydina vrátane vnútorností 40 %, hovädzie zložky 23 %, minerály, olej z repky a slnečnice, rybí tuk."
+  },
+  "SB134": {
+    "parentId": "M064"
+  },
+  "M065": {
+    "mainIngredients": "Tuniak 55 %, ryža 1,5 %, rafinovaný slnečnicový olej a minerály."
+  },
+  "SB135": {
+    "parentId": "M065"
+  },
+  "M066": {
+    "mainIngredients": "Kuracie prsia 48 %, tuniak 27,4 %, ryža 1,4 % a rybí vývar 23,2 %."
+  },
+  "SB136": {
+    "parentId": "M066"
+  },
+  "M067": {
+    "mainIngredients": "Filety z kurčaťa 75 %, vývar z kurčaťa 24 % a ryža 1 %."
+  },
+  "SB137": {
+    "parentId": "M067"
+  },
+  "M068": {
+    "mainIngredients": "Mäso a živočíšne produkty 57 % vrátane hovädzieho 4 %, minerály a rastlinné produkty."
+  },
+  "SB138": {
+    "parentId": "M068"
+  },
+  "M069": {
+    "mainIngredients": "Mäso a živočíšne produkty vrátane 4 % kuracieho v kúskoch, rastlinné produkty, obilniny, minerály a cukry."
+  },
+  "SB139": {
+    "parentId": "M069"
+  },
+  "M070": {
+    "mainIngredients": "Mäso a ďalšie živočíšne zložky vrátane kurčaťa, rastlinné proteíny, ryby a minerály."
+  },
+  "SB140": {
+    "parentId": "M070"
+  },
+  "P001": {
+    "mainIngredients": "Obilniny, rastlinné produkty a proteíny, tuky, oleje, mäso a živočíšne zložky vrátane 4 % kuracieho, minerály."
+  },
+  "SB141": {
+    "parentId": "P001"
+  },
+  "P002": {
+    "mainIngredients": "Rastlinné bielkoviny a ďalšie rastlinné produkty, obilniny, oleje, tuky, živočíšne zložky vrátane lososa a minerály."
+  },
+  "SB142": {
+    "parentId": "P002"
+  },
+  "P003": {
+    "mainIngredients": "Obilniny, rastlinné zložky a bielkoviny, tuky, živočíšne produkty, mliečne zložky vrátane syra 4 % a minerály."
+  },
+  "SB143": {
+    "parentId": "P003"
+  },
+  "P004": {
+    "mainIngredients": "Obilniny, oleje, tuky, živočíšne zložky vrátane najmenej 4 % hovädzieho, minerály a rastlinné produkty."
+  },
+  "SB144": {
+    "parentId": "P004"
+  },
+  "P005": {
+    "mainIngredients": "Mäso a živočíšne zložky vrátane kurčaťa 4 %, rastlinné produkty, tuky, oleje a mliečne zložky."
+  },
+  "SB145": {
+    "parentId": "P005"
+  },
+  "P006": {
+    "mainIngredients": "Mäsové a rybie zložky vrátane lososa 4 %, rastlinné produkty, mliečne produkty, oleje a tuky."
+  },
+  "SB146": {
+    "parentId": "P006"
+  },
+  "P007": {
+    "mainIngredients": "Mäso a živočíšne produkty, rybie zložky vrátane lososa a pstruha (najmenej po 6 %), kvasnice, minerály a cukor."
+  },
+  "SB147": {
+    "parentId": "P007"
+  },
+  "P008": {
+    "mainIngredients": null
+  },
+  "SB148": {
+    "parentId": "P008"
+  },
+  "P009": {
+    "mainIngredients": null
+  },
+  "SB149": {
+    "parentId": "P009"
+  },
+  "P010": {
+    "mainIngredients": "Mäso a mäsové produkty, zelenina, rastlinné bielkoviny, rybie zložky vrátane lososa 3 % a pstruha 1 %, droždie a minerály."
+  },
+  "SB150": {
+    "parentId": "P010"
+  },
+  "P011": {
+    "mainIngredients": "Mäso a živočíšne produkty 95 % vrátane morčacieho 26 % a králičieho 14 %, minerály a kvasnice."
+  },
+  "SB151": {
+    "parentId": "P011"
+  },
+  "P012": {
+    "mainIngredients": "Rybie zložky vrátane lososa 32 %, zelenina, mäso a ďalšie živočíšne produkty, rastlinné produkty, tuky, oleje a sušená petržlenová vňať."
+  },
+  "SB152": {
+    "parentId": "P012"
+  },
+  "P013": {
+    "mainIngredients": "Rastlinné produkty vrátane sladových extraktov 43,7 % a celulózy 4 %, tuky a oleje 31 %, kvasnice s betaglukánom."
+  },
+  "SB153": {
+    "parentId": "P013"
+  },
+  "P014": {
+    "mainIngredients": "Lososová múčka 40 %, hrach, kurací proteín 8 %, bataty, kurací tuk 6 %, tapiokový škrob, brusnice a šípky po 4 %."
+  },
+  "SB154": {
+    "parentId": "P014"
+  },
+  "P015": {
+    "mainIngredients": "Losos 55 % (40 % sušený, 15 % čerstvý), tekvica 12 %, hrach 8 %, kurací tuk 7 %, lososová šťava 5 %, mäta 4 %, mrkva, cícer, ľan a jablká."
+  },
+  "SB155": {
+    "parentId": "P015"
+  },
+  "P016": {
+    "mainIngredients": "Mäso a živočíšne produkty s morčacou zložkou 14 %, rastlinné produkty a minerály."
+  },
+  "SB156": {
+    "parentId": "P016"
+  },
+  "P017": {
+    "mainIngredients": "Mäso a živočíšne zložky 95 % vrátane kuraťa, bravčového a hovädzieho, celulóza, minerály, inulín 1 % a mačacia tráva 0,1 %."
+  },
+  "SB157": {
+    "parentId": "P017"
+  },
+  "P018": {
+    "mainIngredients": "Mäsové a rybie zložky s lososom 4 %, rastlinné produkty, oleje, tuky a mliečne zložky."
+  },
+  "SB158": {
+    "parentId": "P018"
+  },
+  "P019": {
+    "mainIngredients": "Ryby a rybie produkty vrátane lososa 4 %, mäsové zložky, zelenina, rastlinné produkty, tuky a oleje."
+  },
+  "SB159": {
+    "parentId": "P019"
+  },
+  "P020": {
+    "mainIngredients": "Kuracie filé 100 %."
+  },
+  "SB160": {
+    "parentId": "P020"
+  },
+  "P021": {
+    "mainIngredients": "Kuracie filé 100 %."
+  },
+  "SB161": {
+    "parentId": "P021"
+  },
+  "P022": {
+    "mainIngredients": "Obilniny, rastlinné produkty a proteíny, tuky, oleje, mäso a živočíšne zložky vrátane 4 % kuracieho, minerály."
+  },
+  "SB162": {
+    "parentId": "P022"
+  },
+  "P023": {
+    "mainIngredients": "Rastlinné bielkoviny a ďalšie rastlinné produkty, obilniny, oleje, tuky, živočíšne zložky vrátane lososa a minerály."
+  },
+  "SB163": {
+    "parentId": "P023"
+  },
+  "P024": {
+    "mainIngredients": "Obilniny, rastlinné zložky a bielkoviny, tuky, živočíšne produkty, mliečne zložky vrátane syra 4 % a minerály."
+  },
+  "SB164": {
+    "parentId": "P024"
+  },
+  "P025": {
+    "mainIngredients": "Obilniny, oleje, tuky, živočíšne zložky vrátane najmenej 4 % hovädzieho, minerály a rastlinné produkty."
+  },
+  "SB165": {
+    "parentId": "P025"
+  },
+  "P026": {
+    "mainIngredients": "Obilniny, rastlinné produkty a proteíny, tuky, oleje, mäso a živočíšne zložky vrátane 4 % kuracieho, minerály."
+  },
+  "SB166": {
+    "parentId": "P026"
+  },
+  "P027": {
+    "mainIngredients": "Rastlinné bielkoviny a ďalšie rastlinné produkty, obilniny, oleje, tuky, živočíšne zložky vrátane lososa a minerály."
+  },
+  "SB167": {
+    "parentId": "P027"
+  },
+  "P028": {
+    "mainIngredients": "Mäso a živočíšne produkty, rybie zložky vrátane lososa a pstruha (najmenej po 6 %), kvasnice, minerály a cukor."
+  },
+  "SB168": {
+    "parentId": "P028"
+  },
+  "P029": {
+    "mainIngredients": "Mäso a živočíšne produkty 95 % vrátane morčacieho a jahňacieho po 6 %, minerálne látky."
+  },
+  "SB169": {
+    "parentId": "P029"
+  },
+  "P030": {
+    "mainIngredients": "Mäso a mäsové produkty 71,3 % vrátane kurčaťa 43,9 %, zelenina, rastlinné bielkoviny, inulín 1,1 %, droždie, minerály a mačacia tráva 0,11 %."
+  },
+  "SB170": {
+    "parentId": "P030"
+  },
+  "P031": {
+    "mainIngredients": "Mäso a mäsové produkty, zelenina, rastlinné bielkoviny, rybie zložky vrátane lososa 3 % a pstruha 1 %, droždie a minerály."
+  },
+  "SB171": {
+    "parentId": "P031"
+  },
+  "P032": {
+    "mainIngredients": "Rybie zložky vrátane lososa 32 %, zelenina, mäso a ďalšie živočíšne produkty, rastlinné produkty, tuky, oleje a sušená petržlenová vňať."
+  },
+  "SB172": {
+    "parentId": "P032"
+  },
+  "P033": {
+    "mainIngredients": "Mäso a živočíšne produkty 95 % vrátane morčacieho 26 % a králičieho 14 %, minerály a kvasnice."
+  },
+  "SB173": {
+    "parentId": "P033"
+  },
+  "P034": {
+    "mainIngredients": "Rastlinné produkty vrátane sladových extraktov 43,7 % a celulózy 4 %, tuky a oleje 31 %, kvasnice s betaglukánom."
+  },
+  "SB174": {
+    "parentId": "P034"
+  },
+  "P035": {
+    "mainIngredients": "Losos 55 % (40 % sušený, 15 % čerstvý), tekvica 12 %, hrach 8 %, kurací tuk 7 %, lososová šťava 5 %, mäta 4 %, mrkva, cícer, ľan a jablká."
+  },
+  "SB175": {
+    "parentId": "P035"
+  },
+  "P036": {
+    "mainIngredients": "Kačica 55 %, tekvica 12 %, hrach 8 %, tuk z kurčaťa 7 %, kačacia šťava 5 %, maliny 4 % a mrkva 2 %."
+  },
+  "SB176": {
+    "parentId": "P036"
+  },
+  "P037": {
+    "mainIngredients": "Lososová múčka 40 %, hrach, kurací proteín 8 %, bataty, kurací tuk 6 %, tapiokový škrob, brusnice a šípky po 4 %."
+  },
+  "SB177": {
+    "parentId": "P037"
+  },
+  "P038": {
+    "mainIngredients": "Kuracia múčka 40 %, žltý hrach a tuk z kurčaťa 8 %."
+  },
+  "SB178": {
+    "parentId": "P038"
+  },
+  "P039": {
+    "mainIngredients": null
+  },
+  "SB179": {
+    "parentId": "P039"
+  },
+  "P040": {
+    "mainIngredients": "Mäso a živočíšne produkty vrátane kuraťa, zelenina, tuky, oleje, rastlinné bielkoviny a rybie zložky."
+  },
+  "SB180": {
+    "parentId": "P040"
+  },
+  "P041": {
+    "mainIngredients": "Mäso a živočíšne produkty 93 % vrátane morky a králika po 6 %, rastlinné produkty, minerály a droždie."
+  },
+  "SB181": {
+    "parentId": "P041"
+  },
+  "P042": {
+    "mainIngredients": "Mäso a živočíšne zložky vrátane hydiny 67 % a pečene 6 %, minerály."
+  },
+  "SB182": {
+    "parentId": "P042"
+  },
+  "P043": {
+    "mainIngredients": "Mäso a živočíšne produkty 93 % vrátane morky a králika po 6 %, rastlinné produkty, minerály a droždie."
+  },
+  "SB183": {
+    "parentId": "P043"
+  },
+  "P044": {
+    "mainIngredients": "Kačacie mäso 100 %."
+  },
+  "SB184": {
+    "parentId": "P044"
+  },
+  "P045": {
+    "mainIngredients": "Hovädzie mäso 100 %."
+  },
+  "SB185": {
+    "parentId": "P045"
+  },
+  "P046": {
+    "mainIngredients": "Tuniak 100 %."
+  },
+  "SB186": {
+    "parentId": "P046"
+  },
+  "P047": {
+    "mainIngredients": "Kuracie prsia 100 %."
+  },
+  "SB187": {
+    "parentId": "P047"
+  },
+  "P048": {
+    "mainIngredients": "Filety z bielej ryby 100 %."
+  },
+  "SB188": {
+    "parentId": "P048"
+  },
+  "P049": {
+    "mainIngredients": "Kuracie mäso 100 %."
+  },
+  "SB189": {
+    "parentId": "P049"
+  },
+  "P050": {
+    "mainIngredients": "Kuracie prsia 100 %."
+  },
+  "SB190": {
+    "parentId": "P050"
+  },
+  "P051": {
+    "mainIngredients": "Tri samostatné druhy mrazom sušených kúskov z kuracieho, kačacieho a hovädzieho mäsa."
+  },
+  "SB191": {
+    "parentId": "P051"
+  },
+  "P052": {
+    "mainIngredients": "Kuracie mäso 100 %."
+  },
+  "SB192": {
+    "parentId": "P052"
+  },
+  "P053": {
+    "mainIngredients": "Kuracie prsia 30 %, kačacie prsia 23 %, tuniak a hovädzie po 17 %, losos 13 %."
+  },
+  "SB193": {
+    "parentId": "P053"
+  },
+  "P054": {
+    "mainIngredients": "Vývar a tapiokový škrob. V každej porcii je 26 % kuracích pŕs, tuniaka alebo lososa podľa príchute."
+  },
+  "SB194": {
+    "parentId": "P054"
+  },
+  "P055": {
+    "mainIngredients": "Vývar, tapioka a dvojica surovín v pomere 18 % a 8 %. Varianty sú kura s pečeňou, tuniak s krevetami a tuniak s kuracím."
+  },
+  "SB195": {
+    "parentId": "P055"
+  },
+  "P056": {
+    "mainIngredients": "Kurací aj rybí vývar, kura 16 %, kačica 15 %, tapiokový škrob a repkový olej 3 %."
+  },
+  "SB196": {
+    "parentId": "P056"
+  },
+  "P057": {
+    "mainIngredients": "Tuniak, kuracie prsia, tuniak s krabom alebo kurča s krevetami podľa druhu téglika."
+  },
+  "SB197": {
+    "parentId": "P057"
+  },
+  "P058": {
+    "mainIngredients": "Rybí vývar a tapioka, podľa príchute kurča s tekvicou, losos s cuketou, tuniak s mrkvou alebo kurča a tuniak s batatmi."
+  },
+  "SB198": {
+    "parentId": "P058"
+  },
+  "P059": {
+    "mainIngredients": "Hydina 19 %, ryža, proso, živočíšny tuk, zemiaková bielkovina, múčka zo škvariek, hydiny a pečene, celulóza."
+  },
+  "SB199": {
+    "parentId": "P059"
+  },
+  "P060": {
+    "mainIngredients": "Hydina 19 %, ryža, tuk živočíšneho pôvodu, proso, hydinová a pečeňová múčka, repné rezky a lososová múčka."
+  },
+  "SB200": {
+    "parentId": "P060"
+  },
+  "P061": {
+    "mainIngredients": "Oba druhy obsahujú hydinu, ryžu, proso a tuk. Toothies obsahujú aj zemiakový proteín, Hearties aj repné rezky a lososovú múčku."
+  },
+  "SB201": {
+    "parentId": "P061"
+  },
+  "P062": {
+    "mainIngredients": "Štyri kombinácie s minerálmi a droždím. Kura s kačicou, morka s králikom, losos s pstruhom a hovädzie s pečeňou."
+  },
+  "SB202": {
+    "parentId": "P062"
+  },
+  "P063": {
+    "mainIngredients": "Mäso a živočíšne produkty vrátane 6 % hydiny a 6 % pečene, rastlinné zložky."
+  },
+  "SB203": {
+    "parentId": "P063"
+  },
+  "P064": {
+    "mainIngredients": "Mäso a živočíšne produkty 95 % vrátane králičieho 14 %, minerály a kvasnice."
+  },
+  "SB204": {
+    "parentId": "P064"
+  },
+  "P065": {
+    "mainIngredients": "Kuracie a bravčové zložky, zelenina, rastlinné bielkoviny, mliečne zložky vrátane syrového prášku 1,5 %, kvasnice a minerály."
+  },
+  "SB205": {
+    "parentId": "P065"
+  },
+  "P066": {
+    "mainIngredients": "Mäsové zložky s pečeňou 24 % a jaternicou 1 %, zelenina, rastlinné bielkoviny, kvasnice a minerály."
+  },
+  "SB206": {
+    "parentId": "P066"
+  },
+  "P067": {
+    "mainIngredients": "Mäso a mäsové produkty 71,3 % vrátane kuraťa 43,9 %, zelenina, rastlinné bielkoviny, inulín 1,1 %, droždie, minerály a mačacia tráva 0,11 %."
+  },
+  "SB207": {
+    "parentId": "P067"
+  },
+  "P068": {
+    "mainIngredients": "Kuracie a bravčové zložky, zelenina, rastlinné bielkoviny, mliečne zložky vrátane syrového prášku 1,5 %, kvasnice a minerály."
+  },
+  "SB208": {
+    "parentId": "P068"
+  },
+  "P069": {
+    "mainIngredients": "Mäsové zložky s pečeňou 24 % a jaternicou 1 %, zelenina, rastlinné bielkoviny, kvasnice a minerály."
+  },
+  "SB209": {
+    "parentId": "P069"
+  },
+  "P070": {
+    "mainIngredients": "Mäso a mäsové produkty 71,3 % vrátane kuraťa 43,9 %, zelenina, rastlinné bielkoviny, inulín 1,1 %, droždie, minerály a mačacia tráva 0,11 %."
+  },
+  "SB210": {
+    "parentId": "P070"
+  },
+  "P071": {
+    "mainIngredients": "Mäso a živočíšne produkty 95 % vrátane morčacieho a jahňacieho po 6 %, minerály."
+  },
+  "SB211": {
+    "parentId": "P071"
+  },
+  "P072": {
+    "mainIngredients": "Mäsové a rybie zložky s lososom 4 %, rastlinné produkty, oleje, tuky a mliečne zložky."
+  },
+  "SB212": {
+    "parentId": "P072"
+  },
+  "P073": {
+    "mainIngredients": "Mäsové zložky vrátane hovädzieho 4 %, rastlinné a mliečne produkty, inulín 0,15 % a mačacia tráva 0,1 %."
+  },
+  "SB213": {
+    "parentId": "P073"
+  },
+  "P074": {
+    "mainIngredients": "Mäso a živočíšne produkty vrátane kurčaťa 4 %, rastlinné a mliečne zložky."
+  },
+  "SB214": {
+    "parentId": "P074"
+  },
+  "P075": {
+    "mainIngredients": "Mäso a ďalšie živočíšne produkty, rastlinné zložky so sladom 10 % a vlákninou 4 %, mlieko a mliečne produkty."
+  },
+  "SB215": {
+    "parentId": "P075"
+  },
+  "P076": {
+    "mainIngredients": "Mäso a živočíšne produkty vrátane hydiny 25 %, rastlinné zložky, mlieko a mliečne produkty."
+  },
+  "SB216": {
+    "parentId": "P076"
+  },
+  "P077": {
+    "mainIngredients": "Mäsové a rybie zložky vrátane lososa 4 %, rastlinné produkty, mlieko a mliečne výrobky."
+  },
+  "SB217": {
+    "parentId": "P077"
+  },
+  "P078": {
+    "mainIngredients": "Mäso a živočíšne produkty vrátane pečeňovej salámy 4 %, rastlinné a mliečne zložky, tymian."
+  },
+  "SB218": {
+    "parentId": "P078"
+  },
+  "P079": {
+    "mainIngredients": "Mäso a ďalšie živočíšne zložky, rastlinné produkty, mlieko a mliečne výrobky, minerály."
+  },
+  "SB219": {
+    "parentId": "P079"
+  },
+  "P080": {
+    "mainIngredients": "Rastlinné produkty vrátane sladových extraktov 43,7 % a celulózy 4 %, tuky a oleje 31 %, kvasnice s betaglukánom."
+  },
+  "SB220": {
+    "parentId": "P080"
+  },
+  "F001": {
+    "technicalParameters": {
+      "type": "automatické",
+      "capacityLitres": 3.0
+    }
+  },
+  "F002": {
+    "technicalParameters": {
+      "type": "automatické",
+      "capacityLitres": 5.0
+    }
+  },
+  "F003": {
+    "technicalParameters": {
+      "type": "automatické",
+      "capacityLitres": 5.0
+    }
+  },
+  "F004": {
+    "technicalParameters": {
+      "type": "automatické",
+      "capacityLitres": 3.0
+    }
+  },
+  "F005": {
+    "technicalParameters": {
+      "type": "automatické",
+      "capacityLitres": 5.0
+    }
+  },
+  "F006": {
+    "technicalParameters": {
+      "type": "automatické",
+      "capacityLitres": 5.0
+    }
+  },
+  "F007": {
+    "technicalParameters": {
+      "type": "automatické",
+      "capacityLitres": 4.0
+    }
+  },
+  "F008": {
+    "technicalParameters": {
+      "type": "automatické",
+      "capacityLitres": 4.0
+    }
+  },
+  "F009": {
+    "technicalParameters": {
+      "type": "automatické",
+      "capacityLitres": 3.0
+    }
+  },
+  "F010": {
+    "technicalParameters": {
+      "type": "automatické",
+      "capacityLitres": 5.0
+    }
+  },
+  "F011": {
+    "technicalParameters": {
+      "type": "automatické",
+      "capacityLitres": 2.0
+    }
+  },
+  "F012": {
+    "technicalParameters": {
+      "type": "automatické",
+      "capacityLitres": 5.0
+    }
+  },
+  "F013": {
+    "technicalParameters": {
+      "type": "automatické mokré krmivo"
+    }
+  },
+  "F014": {
+    "technicalParameters": {
+      "type": "s kamerou"
+    }
+  },
+  "F015": {
+    "technicalParameters": {
+      "type": "automatické",
+      "capacityLitres": 2.0
+    }
+  },
+  "T001": {
+    "technicalParameters": {
+      "type": "samočistiace"
+    }
+  },
+  "T002": {
+    "technicalParameters": {
+      "type": "samočistiace"
+    }
+  },
+  "T003": {
+    "technicalParameters": {
+      "type": "samočistiace"
+    }
+  },
+  "T004": {
+    "technicalParameters": {
+      "type": "samočistiace"
+    }
+  },
+  "T005": {
+    "technicalParameters": {
+      "type": "samočistiace"
+    }
+  },
+  "T006": {
+    "technicalParameters": {
+      "type": "samočistiace"
+    }
+  },
+  "T007": {
+    "technicalParameters": {
+      "type": "samočistiace"
+    }
+  },
+  "T008": {
+    "technicalParameters": {
+      "type": "samočistiace"
+    }
+  },
+  "T009": {
+    "technicalParameters": {
+      "type": "samočistiace"
+    }
+  },
+  "T010": {
+    "technicalParameters": {
+      "type": "samočistiace"
+    }
+  },
+  "T011": {
+    "technicalParameters": {
+      "type": "samočistiace"
+    }
+  },
+  "T012": {
+    "technicalParameters": {
+      "type": "samočistiace"
+    }
+  },
+  "T013": {
+    "technicalParameters": {
+      "type": "automatická"
+    }
+  },
+  "T014": {
+    "technicalParameters": {
+      "type": "samočistiaca"
+    }
+  },
+  "T015": {
+    "technicalParameters": {
+      "type": "samočistiaca"
+    }
+  }
+}

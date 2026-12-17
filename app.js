@@ -4,6 +4,13 @@
   const products = Array.isArray(window.MACACI_PRODUCTS) ? window.MACACI_PRODUCTS : [];
   const byId = new Map(products.map(product => [product.id, product]));
   const app = document.getElementById('app');
+  const compositionDataUrl = new URL(
+    './zlozenie.json',
+    document.currentScript?.src || document.baseURI,
+  );
+  let compositionData = {};
+  let compositionDataLoaded = false;
+  let compositionDataError = false;
   const DELIVERY_PRICE = 3;
   const CART_KEY = 'macaci-raj-cart-v1';
   const categories = {
@@ -350,7 +357,15 @@
           <h1>Vitajte v Mačacom raji! 🐾</h1>
           <p>Od prvej maškrty po smart kŕmidlo.</p>
           <div class="hero-actions">
-            <a class="button" href="#categories">Preskúmať ponuku <span aria-hidden="true">→</span></a>
+            <a class="button hero-cta" href="#categories">
+              <svg class="hero-cta__paw" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M12 13.2c-3.15 0-5.7 2.25-5.7 5.02 0 1.08.74 1.78 1.75 1.78 1.12 0 2.05-.72 3.95-.72s2.83.72 3.95.72c1.01 0 1.75-.7 1.75-1.78 0-2.77-2.55-5.02-5.7-5.02ZM6.02 10.92c1.18.28 2.38-.58 2.69-1.91.31-1.34-.39-2.65-1.57-2.93-1.18-.28-2.38.58-2.69 1.91-.31 1.34.39 2.65 1.57 2.93Zm11.96 0c1.18-.28 1.88-1.59 1.57-2.93-.31-1.33-1.51-2.19-2.69-1.91-1.18.28-1.88 1.59-1.57 2.93.31 1.33 1.51 2.19 2.69 1.91ZM9.33 7.83c1.05-.13 1.76-1.3 1.58-2.61-.18-1.32-1.19-2.28-2.24-2.15-1.05.13-1.76 1.3-1.58 2.61.18 1.32 1.19 2.28 2.24 2.15Zm5.34 0c1.05.13 2.06-.83 2.24-2.15.18-1.31-.53-2.48-1.58-2.61-1.05-.13-2.06.83-2.24 2.15-.18 1.31.53 2.48 1.58 2.61Z"/>
+              </svg>
+              <span>Preskúmať ponuku</span>
+              <svg class="hero-cta__arrow" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
           </div>
         </div>
         <div class="hero-art" aria-hidden="true">
@@ -483,6 +498,9 @@
       ['Určenie', product.use],
       ['Typ', product.type],
     ].filter(([, value]) => value);
+    const productData = compositionData[product.isTrial ? product.parentId : product.id];
+    const mainIngredients = productData?.mainIngredients;
+    const technicalParameters = productData?.technicalParameters;
     const orderable = isOrderable(product);
     const trialNotice = '';
     app.innerHTML = `
@@ -506,6 +524,30 @@
             </div>
             <button class="button" type="button" data-add-detail="${escapeHtml(product.id)}" ${orderable ? '' : 'disabled'}>${orderable ? 'Pridať do košíka' : 'Objednanie nedostupné'}</button>
           </div>
+          ${product.category === 'feeders' || product.category === 'toilets'
+            ? `<details class="product-data-panel">
+                <summary>Technické parametre</summary>
+                ${technicalParameters
+                  ? `<dl class="product-data-panel__specs">
+                      ${technicalParameters.type ? `<dt>Typ</dt><dd>${escapeHtml(technicalParameters.type)}</dd>` : ''}
+                      ${technicalParameters.capacityLitres != null ? `<dt>Objem zásobníka</dt><dd>${escapeHtml(String(technicalParameters.capacityLitres).replace('.', ','))} l</dd>` : ''}
+                    </dl>`
+                  : compositionDataError
+                    ? '<p class="product-data-panel__message">Technické údaje sa nepodarilo načítať. Skús stránku otvoriť cez lokálny webový server.</p>'
+                    : compositionDataLoaded
+                      ? '<p class="product-data-panel__message">Overené technické parametre nie sú k dispozícii.</p>'
+                      : '<p class="product-data-panel__message">Načítava sa…</p>'}
+              </details>`
+            : `<details class="product-data-panel">
+                <summary>Hlavné zložky</summary>
+                ${mainIngredients
+                  ? `<p class="product-data-panel__ingredients">${escapeHtml(mainIngredients)}</p>`
+                  : compositionDataError
+                    ? '<p class="product-data-panel__message">Zloženie sa nepodarilo načítať. Skús stránku otvoriť cez lokálny webový server.</p>'
+                    : compositionDataLoaded
+                      ? '<p class="product-data-panel__message">Overené zloženie nie je k dispozícii.</p>'
+                      : '<p class="product-data-panel__message">Načítava sa…</p>'}
+              </details>`}
         </div>
       </section>
       <section class="section"><div class="section-heading"><div><span class="eyebrow">ĎALŠÍ OBJAV</span><h2>Podobné produkty</h2></div></div>${cardGrid(products.filter(item => item.id !== product.id && (item.isTrial ? item.trialCategory === product.category : item.category === product.category)).slice(0, 4))}</section>`;
@@ -996,4 +1038,23 @@
 
   window.addEventListener('hashchange', render);
   render();
+  fetch(compositionDataUrl)
+    .then(response => {
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      return response.json();
+    })
+    .then(data => {
+      if (!data || typeof data !== 'object' || Array.isArray(data)) {
+        throw new TypeError('Neplatný formát súboru zlozenie.json');
+      }
+      compositionData = data;
+      compositionDataLoaded = true;
+      render();
+    })
+    .catch(error => {
+      console.error('Nepodarilo sa načítať zlozenie.json:', error);
+      compositionDataLoaded = true;
+      compositionDataError = true;
+      render();
+    });
 })();
