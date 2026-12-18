@@ -334,7 +334,7 @@
   }
 
   function cardGrid(items, className = '') {
-    if (!items.length) return emptyState('Nenašli sme žiadne produkty', 'Skús zmeniť filtre alebo hľadaný výraz.');
+    if (!items.length) return emptyState('Nenašli sme žiadne produkty', 'Skúste zmeniť filtre alebo hľadaný výraz.');
     return `<div class="product-grid ${className}">${items.map(productCard).join('')}</div>`;
   }
 
@@ -408,8 +408,8 @@
     const description = isSearch
       ? 'Vyhľadávanie prehľadáva názvy produktov, značky, príchute a balenia.'
       : (isTrialCatalog
-        ? 'Vyber skúšobné balenie podľa druhu produktu.'
-        : (meta?.description || 'Prezri si produkty z katalógu.'));
+        ? 'Vyberte skúšobné balenie podľa druhu produktu.'
+        : (meta?.description || 'Prezrite si produkty z katalógu.'));
     const source = isTrialCatalog
       ? products.filter(product => product.isTrial)
       : (isSearch ? products : categoryProducts(category));
@@ -490,7 +490,7 @@
   function productPage(id) {
     const product = byId.get(id);
     if (!product) {
-      app.innerHTML = emptyState('Produkt sa nenašiel', 'Skontroluj odkaz alebo pokračuj späť do obchodu.');
+      app.innerHTML = emptyState('Produkt sa nenašiel', 'Skontrolujte odkaz alebo pokračujte späť do obchodu.');
       return;
     }
     const specs = [
@@ -536,7 +536,7 @@
                       ${technicalParameters.capacityLitres != null ? `<dt>Objem zásobníka</dt><dd>${escapeHtml(String(technicalParameters.capacityLitres).replace('.', ','))} l</dd>` : ''}
                     </dl>`
                   : compositionDataError
-                    ? '<p class="product-data-panel__message">Technické údaje sa nepodarilo načítať. Skús stránku otvoriť cez lokálny webový server.</p>'
+                    ? '<p class="product-data-panel__message">Technické údaje sa nepodarilo načítať. Skúste stránku otvoriť cez lokálny webový server.</p>'
                     : compositionDataLoaded
                       ? '<p class="product-data-panel__message">Overené technické parametre nie sú k dispozícii.</p>'
                       : '<p class="product-data-panel__message">Načítava sa…</p>'}
@@ -546,7 +546,7 @@
                 ${mainIngredients
                   ? `<p class="product-data-panel__ingredients">${escapeHtml(mainIngredients)}</p>`
                   : compositionDataError
-                    ? '<p class="product-data-panel__message">Zloženie sa nepodarilo načítať. Skús stránku otvoriť cez lokálny webový server.</p>'
+                    ? '<p class="product-data-panel__message">Zloženie sa nepodarilo načítať. Skúste stránku otvoriť cez lokálny webový server.</p>'
                     : compositionDataLoaded
                       ? '<p class="product-data-panel__message">Overené zloženie nie je k dispozícii.</p>'
                       : '<p class="product-data-panel__message">Načítava sa…</p>'}
@@ -559,13 +559,13 @@
   function cartPage() {
     const items = cartProducts();
     if (!items.length) {
-      app.innerHTML = `<div class="breadcrumbs"><a href="#/">Domov</a><span>/</span><span>Košík</span></div>${emptyState('Košík je zatiaľ prázdny', 'Vyber niečo pre svojho chlpáča a pridaj to do košíka.', '<a class="button" href="#/category/dry">Prejsť do obchodu</a>')}`;
+      app.innerHTML = `<div class="breadcrumbs"><a href="#/">Domov</a><span>/</span><span>Košík</span></div>${emptyState('Košík je zatiaľ prázdny', 'Vyberte niečo pre svojho chlpatého spoločníka a pridajte to do košíka.', '<a class="button" href="#/category/dry">Prejsť do obchodu</a>')}`;
       return;
     }
     const subtotal = items.reduce((sum, item) => sum + item.product.price * item.quantity, 0);
     app.innerHTML = `
       <div class="breadcrumbs"><a href="#/">Domov</a><span>/</span><span>Košík</span></div>
-      <header class="page-heading"><div><span class="eyebrow">TVOJ VÝBER</span><h1>Nákupný košík</h1><p>Objednávka je iba testovacia — údaje sa neposielajú na server.</p></div></header>
+      <header class="page-heading"><div><span class="eyebrow">VÁŠ VÝBER</span><h1>Nákupný košík</h1><p>Objednávka je iba testovacia — údaje sa neposielajú na server.</p></div></header>
       ${storageAvailable ? '' : '<p class="storage-warning" role="status">Prehliadač nedovolil použiť localStorage. Košík zostane uložený iba počas otvorenia tejto stránky.</p>'}
       <div class="cart-layout">
         <div class="cart-list">${items.map(({ product, quantity }) => `
@@ -591,7 +591,7 @@
 
   function checkoutPage() {
     if (!cartProducts().length) {
-      app.innerHTML = emptyState('Najskôr naplň košík', 'K objednávkovému formuláru môžeš pokračovať po výbere produktu.', '<a class="button" href="#/category/dry">Vybrať produkt</a>');
+      app.innerHTML = emptyState('Najskôr naplňte košík', 'K objednávkovému formuláru môžete pokračovať po výbere produktu.', '<a class="button" href="#/category/dry">Vybrať produkt</a>');
       return;
     }
     app.innerHTML = `
@@ -613,7 +613,7 @@
   function contactPage() {
     app.innerHTML = `
       <div class="breadcrumbs"><a href="#/">Domov</a><span>/</span><span>Kontakt</span></div>
-      <header class="page-heading contact-heading"><div><span class="eyebrow">RADI VÁS POČÚVAME</span><h1>Napíšte nám</h1><p>Máte otázky k produktom alebo chcete poradiť? Radi Vám odpovieme.</p></div></header>
+      <header class="page-heading contact-heading"><div><span class="eyebrow">SPOJTE SA S NAMI</span><h1>Kontaktujte nás</h1></div></header>
       <div class="form-layout contact-layout">
         <form class="form-card" id="contact-form">
           <div class="contact-form__row">
@@ -624,12 +624,13 @@
           <div class="field"><label for="contact-message">Vaša správa</label><textarea id="contact-message" name="message" required></textarea></div>
           <button class="button contact-form__button" type="submit">Odoslať správu</button>
         </form>
-        <aside class="contact-aside">
-          <span class="contact-aside__mark" aria-hidden="true">✉</span>
-          <span class="eyebrow">KONTAKTUJTE NÁS</span>
-          <h2>Máte otázky?</h2>
-          <p>Radi Vám odpovieme na Vaše otázky a pomôžeme Vám vybrať vhodné produkty pre Vašu mačku.</p>
-          <p class="contact-aside__thanks">Ďakujeme za Vaše podnety!</p>
+        <aside class="contact-aside" aria-labelledby="contact-card-title">
+          <div class="contact-aside__title">
+            <span class="contact-aside__mark" aria-hidden="true">✉</span>
+            <h2 id="contact-card-title">Napíšte nám!</h2>
+          </div>
+          <p>Napíšte nám a my Vám s radosťou odpovieme na Vaše otázky.</p>
+          <p class="contact-aside__thanks"><strong>Ďakujeme za Vaše podnety!</strong></p>
         </aside>
       </div>`;
   }
@@ -760,22 +761,22 @@
           {
             icon: '💛',
             title: 'Naše poslanie a filozofia',
-            paragraphs: ['Veríme, že starostlivosť o mačku sa začína pozornosťou k jej potrebám. Chceme uľahčiť orientáciu v ponuke a podporiť zodpovedný výber s ohľadom na zdravie, pohodlie a spokojnosť každého zvieraťa.', 'Informácie v katalógu nenahrádzajú odporúčanie veterinára. Pri zdravotných otázkach alebo výbere špeciálnej stravy sa obráť na odborníka.'],
+            paragraphs: ['Veríme, že starostlivosť o mačku sa začína pozornosťou k jej potrebám. Chceme uľahčiť orientáciu v ponuke a podporiť zodpovedný výber s ohľadom na zdravie, pohodlie a spokojnosť každého zvieraťa.', 'Informácie v katalógu nenahrádzajú odporúčanie veterinára. Pri zdravotných otázkach alebo výbere špeciálnej stravy sa obráťte na odborníka.'],
           },
           {
             icon: '🥣',
-            title: 'Čo nájdeš v katalógu',
-            paragraphs: ['Ponuka zahŕňa suché a mokré krmivo, maškrty a smart zariadenia, napríklad kŕmidlá či toalety. Pri produktoch si môžeš prezrieť dostupné údaje o balení, príchuti, určení a cene.'],
+            title: 'Čo nájdete v katalógu',
+            paragraphs: ['Ponuka zahŕňa suché a mokré krmivo, maškrty a smart zariadenia, napríklad kŕmidlá či toalety. Pri produktoch si môžete prezrieť dostupné údaje o balení, príchuti, určení a cene.'],
           },
           {
             icon: '🧪',
             title: 'Výhody skúšobných balení',
-            paragraphs: ['Menšie balenia umožňujú jednoduchšie porovnať varianty a zistiť, čo môže tvojej mačke vyhovovať, bez potreby začínať veľkým balením. Skúšobné produkty sú v katalógu označené samostatne a pri nadväzujúcich produktoch uvádzajú súvis s pôvodným balením.'],
+            paragraphs: ['Menšie balenia umožňujú jednoduchšie porovnať varianty a zistiť, čo môže Vašej mačke vyhovovať, bez potreby začínať veľkým balením. Skúšobné produkty sú v katalógu označené samostatne a pri nadväzujúcich produktoch uvádzajú súvis s pôvodným balením.'],
           },
           {
             icon: '✨',
-            title: 'Prečo si prezrieť Mačací raj',
-            paragraphs: ['Kategórie, vyhľadávanie a filtre uľahčujú orientáciu v sortimente. Pri každej položke môžeš skontrolovať zobrazené informácie a porovnať možnosti. Nákupný proces je iba simulácia, takže projekt môžeš bezpečne preskúmať bez platby či odoslania objednávky.'],
+            title: 'Prečo si vybrať Mačací raj',
+            paragraphs: ['Kategórie, vyhľadávanie a filtre uľahčujú orientáciu v sortimente. Pri každej položke môžete skontrolovať zobrazené informácie a porovnať možnosti. Nákupný proces je iba simulácia, takže projekt môžete bezpečne preskúmať bez platby či odoslania objednávky.'],
           },
         ],
       },
@@ -792,7 +793,7 @@
           {
             icon: '🛒',
             title: 'Ako funguje objednávka',
-            paragraphs: ['Produkty môžeš pridať do košíka a upraviť ich množstvo. V testovacom formulári sa zadáva meno, e-mail a adresa; poznámka je nepovinná. Tlačidlo na dokončenie iba zobrazí potvrdenie simulácie a vymaže obsah košíka. Objednávka sa nikam neodošle a nevzniká skutočný nákup.'],
+            paragraphs: ['Produkty môžete pridať do košíka a upraviť ich množstvo. V testovacom formulári sa zadáva meno, e-mail a adresa; poznámka je nepovinná. Tlačidlo na dokončenie iba zobrazí potvrdenie simulácie a vymaže obsah košíka. Objednávka sa nikam neodošle a nevzniká skutočný nákup.'],
           },
           {
             icon: '🏷️',
@@ -802,12 +803,12 @@
           {
             icon: '↩️',
             title: 'Potvrdenie, zrušenie a povinnosti',
-            paragraphs: ['Po dokončení testovacieho formulára sa zobrazí stránka s poďakovaním; neprichádza e-mailové potvrdenie ani sa nevytvára reálna objednávka. Pred dokončením môžeš produkty z košíka odobrať alebo stránku opustiť. Používaj formulár iba na testovacie údaje a neuvádzaj citlivé informácie.'],
+            paragraphs: ['Po dokončení testovacieho formulára sa zobrazí stránka s poďakovaním; neprichádza e-mailové potvrdenie ani sa nevytvára reálna objednávka. Pred dokončením môžete produkty z košíka odobrať alebo stránku opustiť. Používajte formulár iba na testovacie údaje a neuvádzajte citlivé informácie.'],
           },
           {
             icon: '⚖️',
             title: 'Odstúpenie a práva zákazníka',
-            paragraphs: ['Keďže web neuzatvára skutočnú kúpnu zmluvu, cez túto stránku nie je možné uplatniť odstúpenie od reálneho nákupu, vrátenie tovaru ani reklamáciu. Táto informácia neobmedzuje práva, ktoré by sa uplatňovali pri skutočnom nákupe u predajcu; reálny predaj by si vyžadoval vlastné, úplné a aktuálne podmienky.'],
+            paragraphs: ['Keďže web neuzatvára skutočnú kúpnu zmluvu, cez túto stránku nie je možné uplatniť odstúpenie od reálneho nákupu, vrátenie tovaru ani reklamáciu. Táto informácia neobmedzuje práva, ktoré by sa uplatňovali pri skutočnom nákupe u predajcu; reálny predaj by vyžadoval vlastné, úplné a aktuálne podmienky.'],
           },
           {
             icon: '🎓',
@@ -851,22 +852,22 @@
           {
             icon: '📷',
             title: 'Poškodený alebo nesprávny produkt',
-            paragraphs: ['Pri skutočnej zásielke si poznač názov alebo kód produktu, číslo objednávky a stručný opis problému. Odfoť poškodenie a obal, ak je to možné, a kontaktuj predajcu podľa jeho reklamačného postupu. Tento web nemá napojenie na objednávkový systém a nič z toho nevie spracovať.'],
+            paragraphs: ['Pri skutočnej zásielke si poznačte názov alebo kód produktu, číslo objednávky a stručný opis problému. Odfoťte poškodenie a obal, ak je to možné, a kontaktujte predajcu podľa jeho reklamačného postupu. Tento web nemá napojenie na objednávkový systém a nič z toho nevie spracovať.'],
           },
           {
             icon: '🔧',
             title: 'Smart zariadenia',
-            paragraphs: ['Pri probléme s kŕmidlom alebo smart toaletou uveď model, popis chyby a okolnosti, za ktorých sa prejavila. Priprav aj doklad o kúpe, ak ho máš. Zariadenie nerozoberaj spôsobom, ktorý by mohol spôsobiť ďalšie poškodenie; riaď sa pokynmi jeho výrobcu alebo predajcu.'],
+            paragraphs: ['Pri probléme s kŕmidlom alebo smart toaletou uveďte model, popis chyby a okolnosti, za ktorých sa prejavila. Pripravte aj doklad o kúpe, ak ho máte. Zariadenie nerozoberajte spôsobom, ktorý by mohol spôsobiť ďalšie poškodenie; riaďte sa pokynmi jeho výrobcu alebo predajcu.'],
           },
           {
             icon: '🧾',
             title: 'Údaje potrebné na vybavenie',
-            paragraphs: ['Predajca môže potrebovať tvoje meno a kontaktný e-mail, číslo objednávky, identifikáciu produktu a zrozumiteľný opis požiadavky. Kontaktný formulár na tejto stránke obsahuje meno, e-mail, nepovinné číslo objednávky a správu, ale je iba ukážkový: neposiela ani neukladá údaje a neprijíma prílohy.'],
+            paragraphs: ['Predajca môže potrebovať Vaše meno a kontaktný e-mail, číslo objednávky, identifikáciu produktu a zrozumiteľný opis požiadavky. Kontaktný formulár na tejto stránke obsahuje meno, e-mail, nepovinné číslo objednávky a správu, ale je iba ukážkový: neposiela ani neukladá údaje a neprijíma prílohy.'],
           },
           {
             icon: '📦',
             title: 'Vrátenie tovaru a potraviny',
-            paragraphs: ['Pri reálnom nákupe si vždy najprv vyžiadaj pokyny predajcu a neposielaj tovar na neoverenú adresu. Pri krmive a maškrtách zohľadni bezpečnosť potravín a stav obalu; otvorené alebo poškodené balenie môže mať osobitný postup. Pri smart zariadení priprav aj príslušenstvo a obal, ak ich predajca požaduje. Tieto informácie nenahrádzajú podmienky konkrétneho predajcu.'],
+            paragraphs: ['Pri reálnom nákupe si vždy najprv vyžiadajte pokyny predajcu a neposielajte tovar na neoverenú adresu. Pri krmive a maškrtách zohľadnite bezpečnosť potravín a stav obalu; otvorené alebo poškodené balenie môže mať osobitný postup. Pri smart zariadení pripravte aj príslušenstvo a obal, ak ich predajca požaduje. Tieto informácie nenahrádzajú podmienky konkrétneho predajcu.'],
           },
         ],
       },
@@ -893,14 +894,14 @@
           {
             icon: '🧹',
             title: 'Ako odstrániť uložené údaje',
-            paragraphs: ['Košík môžeš vyprázdniť odstránením položiek alebo dokončením testovacieho procesu. Ak chceš odstrániť aj uloženú kópiu v prehliadači, vymaž údaje stránky v nastaveniach prehliadača alebo odstráň konkrétny kľúč macaci-raj-cart-v1 z lokálneho úložiska pre túto stránku. Vymazanie údajov stránky môže odstrániť aj ďalšie lokálne nastavenia tejto stránky.'],
+            paragraphs: ['Košík môžete vyprázdniť odstránením položiek alebo dokončením testovacieho procesu. Ak chcete odstrániť aj uloženú kópiu v prehliadači, vymažte údaje stránky v nastaveniach prehliadača alebo odstráňte konkrétny kľúč macaci-raj-cart-v1 z lokálneho úložiska pre túto stránku. Vymazanie údajov stránky môže odstrániť aj ďalšie lokálne nastavenia tejto stránky.'],
           },
         ],
       },
     };
     const content = pages[page];
     if (!content) {
-      app.innerHTML = emptyState('Informácia sa nenašla', 'Vyber jednu z položiek v pätičke alebo sa vráť na úvod.');
+      app.innerHTML = emptyState('Informácia sa nenašla', 'Vyberte jednu z položiek v pätičke alebo sa vráťte na úvod.');
       return;
     }
     app.innerHTML = `
@@ -918,7 +919,7 @@
   function render() {
     if (!app) return;
     if (!products.length) {
-      app.innerHTML = emptyState('Katalóg sa nenačítal', 'Skontroluj, že products.js je vedľa index.html.');
+      app.innerHTML = emptyState('Katalóg sa nenačítal', 'Skontrolujte, že products.js je vedľa index.html.');
       updateCartCount();
       return;
     }
@@ -936,7 +937,7 @@
     } else if (path === '/search') {
       catalogPage({ query: params.get('q') || '', trialCategory: params.get('trialCategory') || '' });
     } else {
-      app.innerHTML = emptyState('Túto stránku nepoznáme', 'Vráť sa na úvod a pokračuj vo výbere.');
+      app.innerHTML = emptyState('Túto stránku nepoznáme', 'Vráťte sa na úvod a pokračujte vo výbere.');
     }
     updateCartCount();
   }
