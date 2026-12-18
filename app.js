@@ -354,7 +354,10 @@
     return `
       <section class="hero">
         <div class="hero-copy">
-          <h1>Vitajte v Mačacom raji! 🐾</h1>
+          <div class="hero-title-row">
+            <h1><span>Vitajte v Mačacom</span> <span>raji!</span></h1>
+            <span class="hero-title-paw" aria-hidden="true">🐾</span>
+          </div>
           <p>Od prvej maškrty po smart kŕmidlo.</p>
           <div class="hero-actions">
             <a class="button hero-cta" href="#categories">
