@@ -252,7 +252,7 @@ h1, h2, .category-tile h3, .brand span, .footer-brand span { -webkit-text-stroke
 .contact-aside__title { display:flex; width:100%; justify-content:center; align-items:center; gap:14px; margin:0 0 16px; }
 .contact-aside__mark { display:grid; width:56px; height:56px; flex:0 0 56px; place-items:center; border-radius:18px; background:white; color:var(--orange-hover); font-size:30px; box-shadow:0 8px 20px rgba(145,91,48,.08); }
 .contact-aside h2 { margin:0; color:var(--navy); font-size:clamp(24px,2.4vw,32px); line-height:1.15; white-space:nowrap; -webkit-text-stroke:1px var(--navy); paint-order:stroke fill; text-shadow:0 1px 0 rgba(255,255,255,.5); }
-.contact-aside p { margin:0; color:var(--text); font-size:clamp(18px,1.8vw,21px); line-height:1.65; }
+.contact-aside p { margin:0; color:var(--text); font-size:clamp(18px,1.8vw,21px); line-height:1.65; text-align:center; }
 .contact-aside .contact-aside__thanks { margin-top:18px; padding:0; color:var(--navy); font-size:16px; line-height:1.5; }
 .thank-you { text-align:center; }
 .toast { position:fixed; z-index:20; right:22px; bottom:22px; max-width:420px; border-radius:14px; padding:14px 18px; background:var(--teal); color:white; box-shadow:var(--shadow); animation:toast-in .24s ease-out; }
